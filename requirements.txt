@@ -1,0 +1,9 @@
+pytesseract
+pdf2image
+pdfplumber
+Pillow
+python-docx
+openpyxl
+pypdf
+pdf2docx
+reportlab
